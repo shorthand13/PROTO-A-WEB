@@ -225,6 +225,25 @@ function HomeContent({
           </span>
         </Link>
 
+        {/* Online course */}
+        <Link
+          href="/contact"
+          className="rounded-2xl bg-gradient-to-br from-[#eaad63]/10 to-[#eaad63]/20 border border-[#eaad63]/25 p-5 flex flex-col items-center gap-3 group hover:shadow-md transition-shadow"
+        >
+          <span className="rounded-full bg-white px-3 py-1 text-xs font-bold text-foreground">
+            {t("onlineCourse.badge")}
+          </span>
+          <h3 className="text-xl font-bold text-foreground leading-snug text-center text-balance">
+            {t("onlineCourse.title")}
+          </h3>
+          <p className="text-xs text-muted-foreground leading-relaxed text-center whitespace-pre-line">
+            {t("onlineCourse.subtitle")}
+          </p>
+          <span className="mt-1 inline-flex items-center justify-center rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-white">
+            {t("onlineCourse.cta")}
+          </span>
+        </Link>
+
         {/* Case Studies link */}
         <Link
           href="/case-studies"
@@ -451,6 +470,31 @@ function HomeContent({
                   <span className="text-muted-foreground">{tw("flow.step2")}</span>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Online course */}
+        <section className="px-4 pt-12">
+          <div className="mx-auto max-w-7xl">
+            <div className="rounded-3xl bg-gradient-to-br from-[#eaad63]/10 to-[#eaad63]/20 border border-[#eaad63]/25 p-10 flex items-center justify-between gap-8">
+              <div>
+                <span className="inline-block rounded-full bg-white px-3 py-1 text-xs font-bold text-foreground">
+                  {t("onlineCourse.badge")}
+                </span>
+                <h2 className="mt-3 text-2xl lg:text-3xl font-bold text-foreground">
+                  {t("onlineCourse.title")}
+                </h2>
+                <p className="mt-3 text-base text-muted-foreground whitespace-pre-line">
+                  {t("onlineCourse.subtitle")}
+                </p>
+              </div>
+              <Link
+                href="/contact"
+                className="inline-flex flex-shrink-0 items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-bold text-white shadow-lg hover:bg-primary-dark transition-colors"
+              >
+                {t("onlineCourse.cta")}
+              </Link>
             </div>
           </div>
         </section>

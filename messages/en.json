@@ -177,6 +177,12 @@
     "gallery": {
       "title": "Behind the Scenes"
     },
+    "onlineCourse": {
+      "badge": "Online Course",
+      "title": "Business Transformation with Generative AI",
+      "subtitle": "We run this course online.\nContact us for details and dates.",
+      "cta": "Ask about the course"
+    },
     "videoGallery": {
       "title": "Free Seminar Videos",
       "close": "Close"
